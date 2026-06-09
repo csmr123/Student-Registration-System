@@ -1,0 +1,18 @@
+.moving-text{
+   position: fixed;
+   bottom: 0;
+   width: 100%;
+   background: rgb(80, 43, 226);
+   color: white;
+   white-space: nowrap;
+   overflow: hidden;
+}
+
+.moving-text{
+   animation: moveText 20s linear infinite;
+}
+
+@keyframes moveText{
+   from { transform: translateX(100%); }
+   to { transform: translateX(-100%); }
+}

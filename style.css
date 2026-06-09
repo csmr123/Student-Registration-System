@@ -1,0 +1,29 @@
+body{
+    font-family: Arial;
+    background:rgb(205, 194, 194);
+    padding:20px;
+}
+
+.container{
+    width:400px;
+    margin:auto;
+    background:oklab(80.567% -0.00731 0.01641);
+    padding:20px;
+}
+
+input,select{
+    width:80%;
+    padding:10px;
+    margin:5px 0;
+}
+
+button{
+    width:80%;
+    padding:10px;
+}
+
+table{
+    background:white;
+    width:100%;
+}
+h1{color:blueviolet; font: 20px; font-style:oblique}
